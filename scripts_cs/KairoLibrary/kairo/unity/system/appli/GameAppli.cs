@@ -1,0 +1,37 @@
+using System.Runtime.InteropServices;
+
+namespace kairo.unity.system.appli;
+
+[StructLayout((LayoutKind)0, Size = 40)]
+public struct GameAppli
+{
+	public int Pid;
+
+	public string Language;
+
+	public string Name;
+
+	public string AndPkg;
+
+	public int AndPrice;
+
+	public int AndDate;
+
+	public string IOSPkg;
+
+	public string IOSId;
+
+	public int IOSPrice;
+
+	public int IOSDate;
+
+	public bool IsReleaseAndroid()
+	{
+		return false;
+	}
+
+	public bool IsReleaseIOS()
+	{
+		return false;
+	}
+}

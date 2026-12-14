@@ -1,0 +1,19 @@
+using System.Runtime.InteropServices;
+
+namespace kfw.bsp;
+
+[StructLayout((LayoutKind)0, Size = 16)]
+internal struct BspRange
+{
+	internal int X1 = 0;
+
+	internal int Y1 = 0;
+
+	internal int X2 = 0;
+
+	internal int Y2 = 0;
+
+	internal BspRange(int x1, int y1, int x2, int y2)
+	{
+	}
+}
